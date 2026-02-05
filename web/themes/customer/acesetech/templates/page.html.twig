@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{ language.language_code }}" dir="{{ language.direction }}">
+  <head>
+    <head-placeholder token="{{ placeholder_token|raw }}">
+    <title>{{ head_title|safe_join(' | ') }}</title>
+    <css-placeholder token="{{ placeholder_token|raw }}">
+    <js-placeholder token="{{ placeholder_token|raw }}">
+  </head>
+
+
+    <body{{ attributes }}>
+        <a href="#main-content" class="visually-hidden-focusable">{{ 'Skip to main content'|t }}</a>
+        {{ page.top }}
+        <header role="banner">
+            {{ page.header }}
+        </header>
+    
+        <nav role="navigation">
+            {{ page.primary_menu }}
+        </nav>
+    
+        <section class="main-banner">
+            {{ page.main_banner }}
+        </section>
+    
+        <div class="layout-container">
+            <aside class="layout-sidebar-first" role="complementary">
+            {{ page.sidebar_first }}
+            </aside>
+    
+            <main role="main">
+            <a id="main-content" tabindex="-1"></a>
+            {{ page.content }}
+            </main>
+        </div>
+    
+        <footer role="contentinfo">
+            {{ page.footer }}
+        </footer>
+        <js-bottom-placeholder token="{{ placeholder_token|raw }}">
+    </body>

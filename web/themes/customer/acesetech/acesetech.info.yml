@@ -1,0 +1,15 @@
+name: Acesetech
+type: theme
+description: 'A custom theme for my Drupal site.'
+package: Custom
+core_version_requirement: ^10
+base theme: olivero
+libraries:
+  - acesetech/global-styling
+regions:
+  header: 'Header'
+  primary_menu: 'Primary Menu'
+  main_banner: 'Main Banner'
+  sidebar_first: 'Sidebar First'
+  content: 'Content'
+  footer: 'Footer'
